@@ -1,0 +1,19 @@
+# Dependency version catalog for datascope
+# https://docs.gradle.org/current/userguide/version_catalogs.html
+
+[versions]
+scala              = "2.12.18"
+spark              = "3.5.1"
+scalatest          = "3.2.19"
+scalatestplusJunit = "3.2.19.0"
+slf4j              = "1.7.36"
+junit4             = "4.13.2"
+
+[libraries]
+scala-library       = { module = "org.scala-lang:scala-library",          version.ref = "scala" }
+spark-core          = { module = "org.apache.spark:spark-core_2.12",       version.ref = "spark" }
+spark-sql           = { module = "org.apache.spark:spark-sql_2.12",        version.ref = "spark" }
+scalatest           = { module = "org.scalatest:scalatest_2.12",           version.ref = "scalatest" }
+scalatestplus-junit = { module = "org.scalatestplus:junit-4-13_2.12",      version.ref = "scalatestplusJunit" }
+slf4j-api           = { module = "org.slf4j:slf4j-api",                   version.ref = "slf4j" }
+junit4              = { module = "junit:junit",                            version.ref = "junit4" }
